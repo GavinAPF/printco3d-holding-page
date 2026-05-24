@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Print and Co 3D</title>
+  <link rel="icon" type="image/png" href="/logo.png">
+  <style>
+    :root {
+      --cream: #FAF7F2;
+      --cream-dark: #F0EAE0;
+      --navy: #1B2A3A;
+      --navy-soft: #2C3E50;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--cream);
+      color: var(--navy);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+    .logo {
+      width: 96px;
+      height: 96px;
+      margin-bottom: 2rem;
+      mix-blend-mode: multiply;
+    }
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+      margin-bottom: 1rem;
+    }
+    .brand-second {
+      color: var(--navy-soft);
+      font-weight: 500;
+    }
+    .tagline {
+      font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+      color: var(--navy-soft);
+      max-width: 36rem;
+      margin: 0 auto 3rem;
+      line-height: 1.55;
+    }
+    .card {
+      background: var(--cream-dark);
+      border-radius: 16px;
+      padding: 2rem 1.75rem;
+      max-width: 32rem;
+      width: 100%;
+      box-shadow: 0 1px 3px rgba(27, 42, 58, 0.06), 0 4px 16px rgba(27, 42, 58, 0.04);
+    }
+    .card h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--navy-soft);
+      margin-bottom: 1rem;
+    }
+    .email {
+      display: inline-block;
+      font-size: clamp(1.1rem, 2.4vw, 1.4rem);
+      font-weight: 600;
+      color: var(--navy);
+      text-decoration: none;
+      padding: 0.85rem 1.5rem;
+      border: 2px solid var(--navy);
+      border-radius: 999px;
+      transition: all 0.18s ease;
+    }
+    .email:hover {
+      background: var(--navy);
+      color: var(--cream);
+      transform: translateY(-1px);
+    }
+    .social {
+      margin-top: 1.25rem;
+      font-size: 0.95rem;
+      color: var(--navy-soft);
+    }
+    .social a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1.5px solid currentColor;
+    }
+    .footer {
+      margin-top: 3rem;
+      font-size: 0.85rem;
+      color: var(--navy-soft);
+      opacity: 0.7;
+    }
+    @media (max-width: 480px) {
+      .card { padding: 1.5rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <img src="/logo.png" alt="Print and Co 3D" class="logo">
+
+  <h1>
+    Print and Co 3D
+    <br>
+    <span class="brand-second">is getting an upgrade.</span>
+  </h1>
+
+  <p class="tagline">
+    Our online store is being rebuilt. Custom 3D printing and CAD design are still happening every day, just reach out directly.
+  </p>
+
+  <div class="card">
+    <h2>Contact for custom orders</h2>
+    <a href="mailto:gavin@printco3d.com" class="email">gavin@printco3d.com</a>
+    <p class="social">
+      Or find us on Instagram <a href="https://instagram.com/printandco3d" target="_blank" rel="noopener noreferrer">@printandco3d</a>
+    </p>
+  </div>
+
+  <p class="footer">Arizona based, always. Back online soon.</p>
+</body>
+</html>
